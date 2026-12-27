@@ -66,6 +66,10 @@ In this section, we will list all existing papers on full-duplex SLMs, covering 
 
 We define non-independent models as either prior or subsequent works from the same author team of an existing model, or fine-tuned variants built upon existing full-duplex models.
 
+| Year | Paper/Project | Links | Repo | Open‑source Weight | Notes |
+| ---- | ------------- | ----- | ---- | ------------------ | ----- |
+| 2025 | **Mini-Omni-Reasoner: Token-Level Thinking-in-Speaking in Large Speech Models** | [arXiv:2508.15827](https://arxiv.org/abs/2508.15827) | — | — | Subsequent work from the Mini-Omni team introducing token-level Thinking-in-Speaking on a Thinker-Talker architecture, interleaving silent reasoning tokens with spoken response tokens alongside the Spoken-Math-Problems-3M dataset. ([arXiv](https://arxiv.org/abs/2508.15827)) |
+
 
 
 #### 2. Benchmarks
